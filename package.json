@@ -1,0 +1,11 @@
+{
+  "name": "microfront",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npm run build --prefix front_one && npm run build --prefix front_two && npm run build --prefix container",
+    "start": "concurrently \"npm run preview --prefix front_one -- --port 5001\" \"npm run preview --prefix front_two -- --port 5002\" \"npm run preview --prefix container -- --port 5000\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
